@@ -1,1 +1,1 @@
-Welcome to the epicwar wiki!
+This wiki contains examples of API call result.
